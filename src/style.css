@@ -135,12 +135,25 @@ h1 {
 
 .map-card-footer {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 8px 16px;
   padding-top: 15px;
   border-top: 1px solid #edf0f1;
   color: #78868d;
   font-size: 12px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.grid-swatch {
+  width: 10px;
+  height: 2px;
+  background: #186c68;
 }
 
 .legend-dot {
