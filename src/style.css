@@ -133,6 +133,16 @@ h1 {
   line-height: 1.55;
 }
 
+.axis-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  margin: -7px 0 15px;
+  color: #27867b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
 .map-card-footer {
   display: flex;
   flex-wrap: wrap;
@@ -153,7 +163,15 @@ h1 {
 .grid-swatch {
   width: 10px;
   height: 2px;
-  background: #186c68;
+  background: #c93434;
+}
+
+.hundred-km-swatch {
+  background: #27834d;
+}
+
+.detail-swatch {
+  background: #202326;
 }
 
 .legend-dot {
