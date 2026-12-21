@@ -90,6 +90,65 @@ body {
   font-weight: 500;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.grid-type-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #63727b;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.grid-type-control select {
+  min-width: 88px;
+  padding: 8px 26px 8px 10px;
+  border: 1px solid #dfe6e7;
+  border-radius: 10px;
+  background: white;
+  color: #30434d;
+  font: inherit;
+  cursor: pointer;
+}
+
+.grid-type-control select:focus-visible {
+  outline: 3px solid #a6d0c3;
+  outline-offset: 2px;
+}
+
+.grid-toggle {
+  padding: 9px 13px;
+  border: 1px solid #cfe2dc;
+  border-radius: 10px;
+  background: #eaf5f1;
+  color: #176e64;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.grid-toggle:hover {
+  border-color: #9dc9bb;
+  background: #e0f0ea;
+}
+
+.grid-toggle[aria-pressed='false'] {
+  border-color: #e0e5e7;
+  background: #fff;
+  color: #63727b;
+}
+
+.grid-toggle:focus-visible {
+  outline: 3px solid #a6d0c3;
+  outline-offset: 2px;
+}
+
 .status-dot,
 .legend-dot {
   width: 8px;
@@ -174,6 +233,10 @@ h1 {
   background: #202326;
 }
 
+.graticule-swatch {
+  background: repeating-linear-gradient(90deg, #e87519 0 3px, transparent 3px 5px);
+}
+
 .legend-dot {
   width: 7px;
   height: 7px;
@@ -240,6 +303,28 @@ h1 {
     left: 12px;
     min-height: 56px;
     padding: 0 15px;
+  }
+
+  .topbar-actions {
+    gap: 7px;
+  }
+
+  .map-label {
+    display: none;
+  }
+
+  .grid-type-control > span {
+    display: none;
+  }
+
+  .grid-type-control select {
+    min-width: 0;
+    width: 82px;
+    padding: 8px 5px;
+  }
+
+  .grid-toggle {
+    padding: 8px 10px;
   }
 
   .map-card {
